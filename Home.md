@@ -10,7 +10,7 @@ People behind this work:
 * 	Eman Hussein Abuelzz Hassan
 * 	Adullah Galal Mohamed Ibraheem 
 * 	Abdelhady Ahmed Mohamed Mostafa Othman
-* 	Omar Taher Saed Abdou
+* 	Omar Taher Saad Abdou
 * 	Nahed Ahmed Mohamed Nadeem Abdelghany
 * 	Nada Ihab Ahmed Mohamed Abdelgawad
 * 	Nada Essam Ahmed awad
