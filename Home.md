@@ -7,7 +7,6 @@ Project overview:
 * 	We are determined to have at the end of the available span a full functioned RC car with an obstacle avoiding techniques, line following ones and so other specifications.
 
 People behind this work:
-* 	Eman Hussein Abuelzz Hassan
 * 	Adullah Galal Mohamed Ibraheem 
 * 	Abdelhady Ahmed Mohamed Mostafa Othman
 * 	Omar Taher Saad Abdou
